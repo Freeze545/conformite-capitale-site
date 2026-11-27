@@ -26,7 +26,7 @@ npm run preview
 
 | Adresse | Contenu |
 | --- | --- |
-| `/` | Accueil, offre, déroulement, questions |
+| `/` | Accueil, offre, déroulement, réalisations, questions |
 | `/services/` | Périmètre du forfait et de l’entretien |
 | `/a-propos/` | Lucas Hamel |
 | `/contact/` | Demande de soumission |
@@ -35,6 +35,7 @@ npm run preview
 
 - Les prix `995` et `49` sont écrits dans les pages HTML et dans le pied de page (`src/partials/footer.html`).
 - Section témoignages retirée de l’accueil (placeholders). Réintroduire seulement avec de vrais avis clients.
+- La section Réalisations de l’accueil ne présente que des sites livrés et en ligne. Ne pas y ajouter de maquettes ni de citations inventées.
 - Le périmètre (une ronde de corrections, un envoi de modifications par mois) est un texte de départ. L’ajuster dans `index.html` et `services/index.html` s’il ne correspond plus à l’offre. Le forfait n’annonce pas un nombre de pages.
 
 ## Déployer sur Render
